@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f9f7ef;
+    color: black;
+    padding: 20px;
+}
+.container {
+    max-width: 1500px;
+    margin: 0 auto;
+    background-color: #ebe7da;
+    padding: 20px;
+    border: 1px solid #F0ECDD;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+
+}
+.cabecalho {
+    text-align: center;
+    padding: 25px;
+    border: 1px solid #000000;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+}
+.cabecalho h1 {
+    font-size: 35px;
+    margin-bottom: 5px;
+
+}
+.cabecalho p {
+    font-size: 20px;
+
+}
+.menu {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #000000;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+}
+.menu h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+
+}
+
+.links-menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+}
+
+.links-menu a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid #000000;
+    padding: 7px 30px;
+    font-size: 14px;
+    box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+
+}
+
+.links-menu a:hover {
+    background-color: #abaaaa;
+    color: black;
+
+}
+
+.conteudo {
+    display: flex;
+    gap: 15px;
+    align-items: stretch;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+}
+
+.livros {
+    text-align: center;
+    width: 50%;
+    border: 1px solid black;
+    padding: 15px;
+}
+
+.livros table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+.livros th,
+.livros td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+.formulario {
+    text-align: center;
+    width: 50%;
+    border: 1px solid black;
+    padding: 15px;
+}
+
+.rodape {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #777;
+}
+
+.rodape h2 {
+    font-size: flex;
+    margin-bottom: 5px;
+}
